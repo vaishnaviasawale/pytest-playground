@@ -1,0 +1,71 @@
+pytest --fixtures   # shows builtin and custom fixtures
+
+Note that this command omits fixtures with leading _ unless the -v option is added.
+
+cache -- .../_pytest/cacheprovider.py:577
+    Return a cache object that can persist state between testing sessions.
+
+capsys -- .../_pytest/capture.py:1012
+    Enable text capturing of writes to ``sys.stdout`` and ``sys.stderr``.
+
+capteesys -- .../_pytest/capture.py:1040
+    Enable simultaneous text capturing and pass-through of writes
+    to ``sys.stdout`` and ``sys.stderr`` as defined by ``--capture=``.
+
+capsysbinary -- .../_pytest/capture.py:1075
+    Enable bytes capturing of writes to ``sys.stdout`` and ``sys.stderr``.
+
+capfd -- .../_pytest/capture.py:1103
+    Enable text capturing of writes to file descriptors ``1`` and ``2``.
+
+capfdbinary -- .../_pytest/capture.py:1131
+    Enable bytes capturing of writes to file descriptors ``1`` and ``2``.
+
+doctest_namespace [session scope] -- .../_pytest/doctest.py:737
+    Fixture that returns a :py:class:`dict` that will be injected into the
+    namespace of doctests.
+
+pytestconfig [session scope] -- .../_pytest/fixtures.py:1644
+    Session-scoped fixture that returns the session's :class:`pytest.Config`
+    object.
+
+record_property -- .../_pytest/junitxml.py:321
+    Add extra properties to the calling test.
+
+record_xml_attribute -- .../_pytest/junitxml.py:344
+    Add extra xml attributes to the tag for the calling test.
+
+record_testsuite_property [session scope] -- .../_pytest/junitxml.py:382
+    Record a new ``<property>`` tag as child of the root ``<testsuite>``.
+
+tmpdir_factory [session scope] -- .../_pytest/legacypath.py:297
+    Return a :class:`pytest.TempdirFactory` instance for the test session.
+
+tmpdir -- .../_pytest/legacypath.py:304
+    Return a temporary directory (as `legacy_path`_ object)
+    which is unique to each test function invocation.
+    The temporary directory is created as a subdirectory
+    of the base temporary directory, with configurable retention,
+    as discussed in :ref:`temporary directory location and retention`.
+
+caplog -- .../_pytest/logging.py:621
+    Access and control log capturing.
+
+monkeypatch -- .../_pytest/monkeypatch.py:35
+    A convenient fixture for monkey-patching.
+
+recwarn -- .../_pytest/recwarn.py:36
+    Return a :class:`WarningsRecorder` instance that records all warnings emitted by test functions.
+
+subtests -- .../_pytest/subtests.py:136
+    Provides subtests functionality.
+
+tmp_path_factory [session scope] -- .../_pytest/tmpdir.py:313
+    Return a :class:`pytest.TempPathFactory` instance for the test session.
+
+tmp_path -- .../_pytest/tmpdir.py:328
+    Return a temporary directory (as :class:`pathlib.Path` object)
+    which is unique to each test function invocation.
+    The temporary directory is created as a subdirectory
+    of the base temporary directory, with configurable retention,
+    as discussed in :ref:`temporary directory location and retention`.
